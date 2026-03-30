@@ -49,6 +49,10 @@ Enrich your AI agents with data from your database using remote function/tool ca
 
 ![demo](/assets/demo.gif)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/centralmind-gateway).
+
 ## Features
 
 - ⚡ **Automatic API Generation** – Creates APIs automatically using LLM based on table schema and sampled data
